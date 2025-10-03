@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <p class="logo">OLX</p>
+            <h5 class="h5">!بیچ دے</h5>
+            <input type="text" placeholder="Search...">
+            <button class="btn">Search</button>
+            <button class="post-ad" onclick="Form()">+ Post Ad</button>
+    
+        </div>
+    </header><br><br>
+
+
+    <form id="adForm" onsubmit="postAd(event)" style="display: none;">
+        <h3>Post Your Ad</h3>
+        <input type="text" id="adpicture" placeholder="Enter picture URL" required
+            style="padding: 15px 20px; border-radius: 10px;"><br><br>
+        <input type="text" id="adTitle" placeholder="Enter Title" required
+            style="padding: 15px 20px; border-radius: 10px;"><br><br>
+        <input type="number" id="adPrice" placeholder="Enter Price" required
+            style="padding: 15px 20px; border-radius: 10px;"><br><br>
+        <input type="text" id="adPhone" placeholder="Enter Phone" required
+            style="padding: 15px 20px; border-radius: 10px;"><br><br>
+        <input type="text" id="adAddress" placeholder="Enter Address" required
+            style="padding: 15px 20px; border-radius: 10px;"><br><br>
+        <button type="submit" style="padding: 5px 10px; border-radius: 10px;">Submit</button>
+    </form>
+
+    <!-- userads -->
+    <div id="userAds" style="display:flex;flex-wrap:wrap;gap:10px;"></div>
+
+
+    <!-- dummyjson -->
+    <div id="product" style="display:flex;flex-wrap:wrap;gap:10px;"></div>
+
+
+
+
+
+
+
+    <footer class="footer">
+        <p>&copy; 2025 OLX Clone. All rights reserved.</p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script src="mainpage.js"></script>
+</body>
+
+</html>

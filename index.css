@@ -1,0 +1,139 @@
+/* Reset basic */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+body {
+  background: linear-gradient(125deg, #23e5db 0%, #002f34 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+h2{
+  position: absolute;
+  top: 20px;
+  right: 600px;
+  font-size: 50px;
+   
+}
+
+/* Wrapper for forms */
+.form-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+  animation: fadeIn 0.5s ease-in-out;
+  margin: 10px;
+}
+
+/* Headings */
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+.form-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-container input:focus {
+  border-color: #2575fc;
+  outline: none;
+  box-shadow: 0px 0px 6px rgba(37,117,252,0.5);
+}
+
+/* Buttons */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #36c9c2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #002f34;
+}
+
+/* Links */
+.form-container p {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+}
+
+.form-container p a {
+  color: #002f34;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.form-container p a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile devices (max-width: 480px) */
+@media (max-width: 480px) {
+  .form-container {
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .form-container h1 {
+    font-size: 22px;
+  }
+
+  .form-container input,
+  .form-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .form-container p {
+    font-size: 12px;
+  }
+}
+
+/* Tablets (481px – 768px) */
+@media (max-width: 768px) {
+  .form-container {
+    max-width: 80%;
+    padding: 25px;
+  }
+
+  .form-container h1 {
+    font-size: 24px;
+  }
+}
+
+/* Large screens (above 1200px) */
+@media (min-width: 1200px) {
+  .form-container {
+    max-width: 400px; /* fix width for big screens */
+  }
+}
+
+

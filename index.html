@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+   
+</head>
+
+<body>
+    <h2>OLX</h2>
+    <div class="form-container">
+        <h1>Sign Up</h1>
+        <form onsubmit="userSignUp(event)" id="signupForm" >
+            <input type="text" id="firstName" placeholder="Enter your First Name" required>
+            <input type="text" id="lastName" placeholder="Enter your Last Name" required>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <input type="password" id="password" placeholder="Enter your password" required>
+            <button type="submit">Sign Up</button>
+        </form>
+         <p>Already have an account? <a href="#loginForm" onclick="showLogin()">Login here</a></p>
+    </div>
+    
+    <div style="display: none;" id="loginForm" class="form-container">
+        <h1>login</h1>
+        <form onsubmit="login(event)">
+        <input type="email" placeholder="Enter Your Email" name="email" id="eml">
+        <input type="password" placeholder="Enter Your Password" name="password" id="paswrd">
+        <button>login</button>
+        </form>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
